@@ -2,4 +2,5 @@ Welcome to the GotNext wiki! GotNext is a clone of Meetup, but with a focus on t
 
 * [Feature List](./feature-list)
 * [User Stories](./user-stories)
+* [Database Schema] (./database-schema)
 
