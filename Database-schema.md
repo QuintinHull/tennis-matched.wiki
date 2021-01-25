@@ -1,1 +1,1 @@
-![](https://cdn1.bbcode0.com/uploads/2021/1/25/37f258642f021a25d459b3d945276aaf-full.png)
+![](https://cdn1.bbcode0.com/uploads/2021/1/25/74c42bb8c7ece59f18933e778814e90d-full.png)
