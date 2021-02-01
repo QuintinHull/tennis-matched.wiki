@@ -1,1 +1,1 @@
-![] https://i.ibb.co/zrxcBW8/Screen-Shot-2021-02-01-at-8-07-30-AM.png
+[![Screen-Shot-2021-02-01-at-8-07-30-AM.png](https://i.postimg.cc/J4GxHWrB/Screen-Shot-2021-02-01-at-8-07-30-AM.png)](https://postimg.cc/qzHyWSCk)
