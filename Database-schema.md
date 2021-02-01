@@ -1,1 +1,1 @@
-![]https://ibb.co/zrxcBW8"><img src="https://i.ibb.co/MsSTty8/Screen-Shot-2021-02-01-at-8-07-30-AM.png
+![]https://i.ibb.co/MsSTty8/Screen-Shot-2021-02-01-at-8-07-30-AM.png
