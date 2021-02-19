@@ -1,4 +1,4 @@
-GotNext feature list:
+TennisMatched feature list:
 
 # MVP
 ### 1. User authentication
